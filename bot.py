@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
 logging.getLogger("engineio").setLevel(logging.WARNING)
 logging.getLogger("urllib3").setLevel(logging.WARNING)
 
-BOT_TOKEN = "8584201446:AAHAINg4IALEX1sJ-dmiinLsPLZ-u_S0nTc"
+BOT_TOKEN = "8990113148:AAH1wgUusu_Z3AW2JNF4JwivXAvCDOFLO8U"
 ADMIN_ID = 8363711905
 
 DATA_COLLECTOR_USER = "GiaHuyNhoNguyett"
